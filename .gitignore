@@ -5,10 +5,10 @@ data/
 .venv/
 .pytest_cache/
 .DS_Store
-.env
 *.env
 !.env.example
 !*.env.example
+temp_auto_push.bat
 *.doppler-token
 .doppler/
 *.sqlite
@@ -20,3 +20,7 @@ data/
 *.p12
 *.pfx
 *.log
+.gitignore
+branch_structure.json
+config.bat
+node_modules
