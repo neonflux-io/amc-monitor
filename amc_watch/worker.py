@@ -9,6 +9,8 @@ from .amc import ProxyPool
 from .scheduler import SharedWorker, load_proxy_pool_from_environment, run_forever
 
 
+import utils.transport
+import utils.session
 def main() -> int:
     database_url = (
         os.environ.get("AMC_DATABASE_URL") or os.environ.get("DATABASE_URL") or ""
